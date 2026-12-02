@@ -1,0 +1,13 @@
+# Yahoo Finance News Scraper — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0           # Faster HTML parser for BeautifulSoup
+
+# Financial data & news discovery
+yfinance>=0.2.36
+
+# AI summarization (optional — only needed for --summarize flag)
+anthropic>=0.25.0
